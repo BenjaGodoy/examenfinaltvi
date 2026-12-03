@@ -4,7 +4,6 @@ Dashboard interactivo hecho con **Streamlit** y **Plotly Express** a partir del 
 
 **App publicada:** https://examenfinaltvi-shphfvbzu8hatrvkb79bbo.streamlit.app
 
-![Captura del dashboard](captura.png)
 
 ## Descripción
 El dashboard responde **en qué zonas, en qué momentos y qué tipos de delito concentran la actividad criminal en Los Ángeles entre 2016 y 2019**. Está pensado para quienes planifican el patrullaje y la prevención.
