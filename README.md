@@ -2,7 +2,7 @@
 
 Dashboard interactivo hecho con **Streamlit** y **Plotly Express** a partir del análisis exploratorio del Certamen 2 de Visualización de la Información (UDD, 2026).
 
-**App publicada:** [PEGAR AQUÍ EL ENLACE .streamlit.app](https://share.streamlit.io)
+**App publicada:** https://examenfinaltvi-shphfvbzu8hatrvkb79bbo.streamlit.app
 
 ![Captura del dashboard](captura.png)
 
